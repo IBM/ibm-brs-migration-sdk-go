@@ -1,13 +1,14 @@
 {
-  "service": "backup-recovery",
+  "service": "backup-recovery-migration",
   "production_code": "yes",
   "security_sensitive": "no",
   "ip_sensitive": "no",
   "other": {
-    "owner_squad": "BRS SRE",
-    "description": "IBM BRS Migration SDK"
+    "owner_squad": "BRS SDK",
+    "description": "IBM GO SDK for the BRS Migration"
   },
   "production_branches": [
-    "main"
+    "main",
+    "staging"
   ]
 }
